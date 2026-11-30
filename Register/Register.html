@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar - Comrades</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+
+
+    <header class="logo">
+  <img src="images/logo.png" alt="Comrades">
+    </header>
+
+
+    <section class="card">
+      <h1 class="card-title">Selamat Datang di Website Kami</h1>
+      <p class="card-subtitle">Silahkan daftarkan akun anda untuk melanjutkan</p>
+
+      <form class="form" action="#" method="post">
+
+        <div class="field">
+          <label for="email">Alamat Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" required>
+        </div>
+
+        <div class="field">
+          <label for="telepon">Nomor Telepon</label>
+          <input type="tel" id="telepon" name="telepon" required>
+        </div>
+
+        <div class="field">
+          <label for="sandi">Kata Sandi</label>
+          <input type="password" id="sandi" name="sandi" required>
+        </div>
+
+        <div class="field">
+          <label for="konfirmasi">Konfirmasi Kata Sandi</label>
+          <input type="password" id="konfirmasi" name="konfirmasi" required>
+        </div>
+
+        <label class="terms">
+          <input type="checkbox" name="setuju" required>
+          <span>Saya Membaca dan Menyetujui <a href="#">Syarat dan Ketentuan</a></span>
+        </label>
+
+        <button type="submit" class="btn">BUAT AKUN</button>
+
+        <p class="login-text">Sudah Memiliki Akun? <a href="../Login/Login.html">Login</a></p>
+      </form>
+    </section>
+
+  </main>
+
+
+  <script src="Register.js"></script>
+
+</body>
+</html>
