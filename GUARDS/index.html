@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comrades – Comrades Guards</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400;1,900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER (dari beranda) ================= -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <button class="menu-btn" type="button" aria-label="Buka menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a class="brand" href="../Catalog/catalog%20after%20login.html" aria-label="Comrades – Katalog">
+        <img src="logo.png" alt="Comrades">
+      </a>
+
+      <div class="account">
+        <button class="account__toggle" type="button" aria-label="Buka menu akun" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 9l6 6 6-6"></path>
+          </svg>
+        </button>
+
+        <a class="avatar-link" href="../Profile/profile.html" aria-label="Profil saya">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="9.5" r="4.2"></circle>
+            <path d="M3.5 24c.8-4.6 4.2-7.4 8.5-7.4s7.7 2.8 8.5 7.4z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= KONTEN COMRADES GUARDS ================= -->
+  <main class="guards-page">
+    <div class="guards-container">
+
+      <!-- Kolom Kiri: Tombol Kembali, Judul & Kartu Fitur -->
+      <div class="guards-content">
+
+        <a href="#" class="btn-back">
+          <span class="btn-back__arrow" aria-hidden="true">&larr;</span>
+          Kembali
+        </a>
+
+        <!-- Header Judul & Logo Perisai -->
+        <div class="guards-hero">
+          <div class="guards-shield">
+            <!-- Pasang gambar perisai Comrades di sini -->
+            <img src="WhatsApp Image 2026-11-28 at 5.58.21 PM.jpeg" alt="Logo Perisai Comrades Guards">
+          </div>
+          <div class="guards-title-wrap">
+            <h1 class="guards-title">COMRADES GUARDS</h1>
+            <p class="guards-subtitle">Belanja lebih aman, bersama Comrades.</p>
+          </div>
+        </div>
+
+        <!-- Kartu Putih Utama -->
+        <section class="guards-card" aria-labelledby="card-heading">
+          <header class="guards-card__head">
+            <h2 id="card-heading" class="guards-card__title">Belanja Lebih Aman Bersama Comrades</h2>
+            <p class="guards-card__desc">Comrades Guards hadir untuk memberikan perlindungan dan rasa aman selama proses belanja di Comrades.</p>
+          </header>
+
+          <ul class="guards-list">
+            <!-- Item 1 -->
+            <li class="guards-item">
+              <div class="guards-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2L4 5.5v6.1c0 5.3 3.4 10.2 8 11.4 4.6-1.2 8-6.1 8-11.4V5.5L12 2z" fill="currentColor"/>
+                  <path d="M9 12.2l2 2 4.2-4.2" stroke="#FDE8AA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                </svg>
+              </div>
+              <div class="guards-item__body">
+                <h3>Transaksi Aman</h3>
+                <p>Pembayaran diproses dengan aman untuk menjaga keamanan transaksi kamu.</p>
+              </div>
+            </li>
+
+            <!-- Item 2 -->
+            <li class="guards-item">
+              <div class="guards-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="4" y="14" width="3.5" height="6" rx="1" fill="currentColor"/>
+                  <rect x="10.25" y="10" width="3.5" height="10" rx="1" fill="currentColor"/>
+                  <rect x="16.5" y="5" width="3.5" height="15" rx="1" fill="currentColor"/>
+                </svg>
+              </div>
+              <div class="guards-item__body">
+                <h3>Data Terlindungi</h3>
+                <p>Informasi pribadi dan data pesanan kamu dijaga dengan aman dan digunakan sesuai kebutuhan transaksi.</p>
+              </div>
+            </li>
+
+            <!-- Item 3 -->
+            <li class="guards-item">
+              <div class="guards-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2L3 6.5v11L12 22l9-4.5v-11L12 2z" fill="currentColor"/>
+                  <path d="M3 6.5L12 11l9-4.5M12 11v11M7.5 4.2l9 4.5" stroke="#FDE8AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                </svg>
+              </div>
+              <div class="guards-item__body">
+                <h3>Pesanan Terjamin</h3>
+                <p>Kami memastikan pesanan kamu diproses dan dikirim sesuai informasi yang tertera.</p>
+              </div>
+            </li>
+
+            <!-- Item 4 -->
+            <li class="guards-item">
+              <div class="guards-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 13v-1a8 8 0 0 1 16 0v1" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                  <rect x="2.5" y="12" width="4" height="6" rx="2" fill="currentColor"/>
+                  <rect x="17.5" y="12" width="4" height="6" rx="2" fill="currentColor"/>
+                  <path d="M19 17v1a3 3 0 0 1-3 3h-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+                  <circle cx="12" cy="21" r="1.5" fill="currentColor"/>
+                </svg>
+              </div>
+              <div class="guards-item__body">
+                <h3>Bantuan &amp; Perlindungan</h3>
+                <p>Jika terjadi kendala dalam proses pembelian, Comrades siap membantu menyelesaikan masalah pesanan kamu.</p>
+              </div>
+            </li>
+
+            <!-- Item 5 -->
+            <li class="guards-item">
+              <div class="guards-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="8" r="2.8" fill="currentColor"/>
+                  <circle cx="6.5" cy="9.5" r="2.2" fill="currentColor"/>
+                  <circle cx="17.5" cy="9.5" r="2.2" fill="currentColor"/>
+                  <path d="M7.5 18.5c0-2.6 2-4.5 4.5-4.5s4.5 1.9 4.5 4.5v1H7.5v-1z" fill="currentColor"/>
+                  <path d="M2.5 18.5c0-2 1.5-3.6 3.5-3.9-.5.9-.8 2-.8 3.2v.7H2.5zM21.5 18.5c0-2-1.5-3.6-3.5-3.9.5.9.8 2 .8 3.2v.7h2.7z" fill="currentColor"/>
+                </svg>
+              </div>
+              <div class="guards-item__body">
+                <h3>Belanja Tanpa Khawatir</h3>
+                <p>Dengan Comrades Guards, setiap pembelian dibuat agar kamu bisa berbelanja dengan lebih aman, nyaman, dan tenang.</p>
+              </div>
+            </li>
+          </ul>
+
+          <!-- Banner Bawah di Dalam Kartu -->
+          <div class="guards-banner">
+            <div class="guards-banner__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2L4 5.5v6.1c0 5.3 3.4 10.2 8 11.4 4.6-1.2 8-6.1 8-11.4V5.5L12 2z" fill="currentColor"/>
+                <path d="M9 12.2l2 2 4.2-4.2" stroke="#FDE8AA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              </svg>
+            </div>
+            <span class="guards-banner__divider" aria-hidden="true"></span>
+            <p class="guards-banner__text">Transaksi dijamin oleh Comrades Guards.</p>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Kolom Kanan: Ilustrasi ID Card / Lanyard Comrades Guards -->
+      <div class="guards-visual">
+        <!-- Pasang gambar ilustrasi ID Card Comrades Guards di sini -->
+        <img src="WhatsApp Image 2026-11-28 at 5.57.36 PM.jpeg" alt="Ilustrasi ID Card Comrades Guards">
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ================= FOOTER (dari beranda) ================= -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <p class="site-footer__name">Comrades Archive</p>
+        <p class="site-footer__copy">© 2026 Comrades. All rights reserved.</p>
+      </div>
+
+      <nav aria-label="Tautan footer">
+        <ul class="site-footer__links">
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Editorial Care</a></li>
+          <li><a href="#">Stockists</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
