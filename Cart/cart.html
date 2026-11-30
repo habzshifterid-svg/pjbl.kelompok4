@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comrades – Keranjang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+  <!-- Checkbox tersembunyi untuk kontrol buka-tutup menu & profil TANPA JavaScript -->
+  <input type="checkbox" id="toggle-menu" class="nav-toggle" hidden>
+  <input type="checkbox" id="toggle-profile" class="nav-toggle" hidden>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <!-- Tombol Garis Tiga (Label terhubung ke #toggle-menu) -->
+      <label for="toggle-menu" class="menu-btn" aria-label="Buka menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <a class="brand" href="../Homepage/homepage%20after%20login.html" aria-label="Comrades – Beranda">
+        <img src="logo.png" alt="Comrades">
+      </a>
+
+      <!-- Bagian Akun setelah login (Panah dropdown & Foto Profil di Kanan Atas) -->
+      <div class="account">
+        <label for="toggle-profile" class="account__toggle" aria-label="Buka menu akun" style="cursor: pointer;">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 9l6 6 6-6"></path>
+          </svg>
+        </label>
+
+        <a class="avatar-link" href="../Profile/profile.html" aria-label="Profil saya">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="9.5" r="4.2"></circle>
+            <path d="M3.5 24c.8-4.6 4.2-7.4 8.5-7.4s7.7 2.8 8.5 7.4z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MENU SAMPING (GARIS TIGA) ================= -->
+  <nav class="side-menu" aria-label="Menu utama">
+    <a class="side-menu__link" href="../Homepage/homepage%20after%20login.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+        <path d="M9 22V12h6v10"/>
+      </svg>
+      <span>Home</span>
+    </a>
+
+    <p class="side-menu__label">Discover</p>
+    <a class="side-menu__link" href="../Catalog/catalog%20after%20login.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+        <path d="M3 6h18M16 10a4 4 0 0 1-8 0"/>
+      </svg>
+      <span>Catalog</span>
+    </a>
+    <a class="side-menu__link" href="../Lookbook/lookbook%20after%20login.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+      </svg>
+      <span>Lookbook</span>
+    </a>
+
+    <hr class="side-menu__divider">
+
+    <p class="side-menu__label">Information</p>
+    <a class="side-menu__link" href="../GUARDS/index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M12 16v-4M12 8h.01"/>
+      </svg>
+      <span>About Us</span>
+    </a>
+    <a class="side-menu__link" href="../CHATING/index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>
+      </svg>
+      <span>Contact</span>
+    </a>
+  </nav>
+
+  <!-- ================= DROPDOWN PROFIL (KANAN ATAS) ================= -->
+  <div class="dropdown profile-menu">
+    <div class="profile-menu__head">
+      <div class="profile-menu__avatar">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="9.5" r="4.2"></circle>
+          <path d="M3.5 24c.8-4.6 4.2-7.4 8.5-7.4s7.7 2.8 8.5 7.4z"></path>
+        </svg>
+      </div>
+      <div>
+        <p class="profile-menu__title">Account</p>
+        <p class="profile-menu__sub">Manage Your Account</p>
+      </div>
+    </div>
+
+    <hr class="profile-menu__divider">
+
+    <a class="profile-menu__item" href="../Profile/profile.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="8" r="4"/>
+        <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>
+      </svg>
+      <span>Profile</span>
+    </a>
+    <a class="profile-menu__item" href="../RIWAYAT%20PESANAN/index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+        <path d="M3 6h18M16 10a4 4 0 0 1-8 0"/>
+      </svg>
+      <span>Orders</span>
+    </a>
+    <a class="profile-menu__item" href="../Favorite/favorite.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
+      </svg>
+      <span>Favourite</span>
+    </a>
+    <a class="profile-menu__item" href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="3"/>
+        <circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/>
+      </svg>
+      <span>Settings</span>
+    </a>
+
+    <hr class="profile-menu__divider">
+
+    <a class="profile-menu__item is-danger" href="../Login/Login.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>
+      </svg>
+      <span>Logout</span>
+    </a>
+  </div>
+
+  <main class="container">
+    <div class="cart-layout">
+
+      <!-- ================= DAFTAR PRODUK ================= -->
+      <section aria-label="Daftar produk di keranjang">
+        <div class="cart-list">
+
+          <article class="cart-item" data-price="249000">
+            <div class="cart-item__image"> <img src="Heritage Watch.jpg" alt="Heritage Watch"> </div>
+            <div class="cart-item__info">
+              <h3 class="cart-item__name">Heritage Watch</h3>
+              <div class="rating">
+                <span class="stars" style="--rating: 4.8" aria-hidden="true">★★★★★</span>
+                <span class="score">★ 4.8 (63)</span>
+              </div>
+              <p class="cart-item__unit">Rp 249.000</p>
+            </div>
+            <div class="qty">
+              <button type="button" data-act="minus" aria-label="Kurangi jumlah">−</button>
+              <span class="qty__value">1</span>
+              <button type="button" data-act="plus" aria-label="Tambah jumlah">+</button>
+            </div>
+            <div class="cart-item__side">
+              <p class="cart-item__total">Rp 249.000</p>
+              <button class="cart-item__remove" type="button">Batalkan Produk ini</button>
+            </div>
+          </article>
+
+          <article class="cart-item" data-price="79000">
+            <div class="cart-item__image"> <img src="Essential Cap.jpg" alt="Essential Cap"> </div>
+            <div class="cart-item__info">
+              <h3 class="cart-item__name">Essential Cap</h3>
+              <div class="rating">
+                <span class="stars" style="--rating: 4.8" aria-hidden="true">★★★★★</span>
+                <span class="score">★ 4.8 (21)</span>
+              </div>
+              <p class="cart-item__unit">Rp 79.000</p>
+            </div>
+            <div class="qty">
+              <button type="button" data-act="minus" aria-label="Kurangi jumlah">−</button>
+              <span class="qty__value">1</span>
+              <button type="button" data-act="plus" aria-label="Tambah jumlah">+</button>
+            </div>
+            <div class="cart-item__side">
+              <p class="cart-item__total">Rp 79.000</p>
+              <button class="cart-item__remove" type="button">Batalkan Produk ini</button>
+            </div>
+          </article>
+
+          <article class="cart-item" data-price="39000">
+            <div class="cart-item__image"> <img src="Black Glasses.jpg" alt="Black Glasses"> </div>
+            <div class="cart-item__info">
+              <h3 class="cart-item__name">Black Glasses</h3>
+              <div class="rating">
+                <span class="stars" style="--rating: 4.8" aria-hidden="true">★★★★★</span>
+                <span class="score">★ 4.8 (9)</span>
+              </div>
+              <p class="cart-item__unit">Rp 39.000</p>
+            </div>
+            <div class="qty">
+              <button type="button" data-act="minus" aria-label="Kurangi jumlah">−</button>
+              <span class="qty__value">1</span>
+              <button type="button" data-act="plus" aria-label="Tambah jumlah">+</button>
+            </div>
+            <div class="cart-item__side">
+              <p class="cart-item__total">Rp 39.000</p>
+              <button class="cart-item__remove" type="button">Batalkan Produk ini</button>
+            </div>
+          </article>
+
+          <article class="cart-item" data-price="99000">
+            <div class="cart-item__image"> <img src="New York Yankee Cap.jpg" alt="New York Yankee Cap"> </div>
+            <div class="cart-item__info">
+              <h3 class="cart-item__name">New York Yankee Cap</h3>
+              <div class="rating">
+                <span class="stars" style="--rating: 4.8" aria-hidden="true">★★★★★</span>
+                <span class="score">★ 4.8 (138)</span>
+              </div>
+              <p class="cart-item__unit">Rp 99.000</p>
+            </div>
+            <div class="qty">
+              <button type="button" data-act="minus" aria-label="Kurangi jumlah">−</button>
+              <span class="qty__value">1</span>
+              <button type="button" data-act="plus" aria-label="Tambah jumlah">+</button>
+            </div>
+            <div class="cart-item__side">
+              <p class="cart-item__total">Rp 99.000</p>
+              <button class="cart-item__remove" type="button">Batalkan Produk ini</button>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="cart-empty" hidden>Keranjang kosong.</p>
+      </section>
+
+      <!-- ================= RINGKASAN PESANAN ================= -->
+      <aside class="summary" aria-labelledby="summary-title">
+        <h2 id="summary-title">Ringkasan Pesanan</h2>
+
+        <div class="summary__row">
+          <span id="subtotal-label">Subtotal (4 Barang)</span>
+          <span id="subtotal">Rp 466.000</span>
+        </div>
+        <div class="summary__row">
+          <span>Ongkos Kirim</span>
+          <span id="shipping">Rp 15.000</span>
+        </div>
+
+        <hr>
+
+        <div class="summary__row summary__row--total">
+          <span>Total</span>
+          <span id="total">Rp 481.000</span>
+        </div>
+
+        <a class="checkout" href="../STATUS%20PESANAN/index.html" style="display: flex; align-items: center; justify-content: center;">Check Out →</a>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <p class="site-footer__name">Comrades Archive</p>
+        <p class="site-footer__copy">© 2026 Comrades. All rights reserved.</p>
+      </div>
+
+      <nav aria-label="Tautan footer">
+        <ul class="site-footer__links">
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Editorial Care</a></li>
+          <li><a href="#">Stockists</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
