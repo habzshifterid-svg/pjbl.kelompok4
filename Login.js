@@ -3,7 +3,7 @@ const emailInput = document.getElementById('email');
 const sandiInput = document.getElementById('sandi');
 
 
-const halamanTujuan = '../Homepage/homepage%20after%20login.html';
+const halamanTujuan = '..pjbl.kelompok4/Homepage/homepage%20after%20login.html';
 
 loginForm.addEventListener('submit', function (e) {
   e.preventDefault();
