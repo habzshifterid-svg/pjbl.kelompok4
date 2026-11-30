@@ -1,0 +1,565 @@
+/* =========================================================
+   Comrades – Status Pesanan
+   Header, Navbar, dan Footer menggunakan kode beranda/katalog
+   ========================================================= */
+
+:root {
+  /* warna dan font dari beranda */
+  --page-bg: #FEF8E6;
+  --hero-bg: #FBE29B;
+  --card-bg: #FFFBF1;
+  --card-border: #CBC3AE;
+  --ink: #111111;
+  --accent: #EB7A6C;
+  --star-empty: #D6D0C0;
+  --ph-bg: #E9E2CE;
+  --font: "Roboto", Arial, Helvetica, sans-serif;
+  --gutter: clamp(16px, 4.3vw, 62px);
+
+  /* khusus katalog & tombol */
+  --btn-dark: #2E2A1F;
+  --btn-coral: #DF6659;
+
+  /* footer dari beranda */
+  --footer-bg: #F0EDE6;
+  --footer-border: #CFCAC0;
+  --footer-ink: #1A1A1A;
+  --footer-muted: #3D3D3D;
+  --footer-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  --header-h: 85px; /* diperbarui otomatis oleh JS */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--page-bg);
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* ---------- Header (dari beranda) ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  min-height: 85px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.site-header__inner {
+  height: 100%;
+  min-height: 85px;
+  display: flex;
+  align-items: center;
+  padding: 0 25px 0 12px;
+}
+
+.menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 36px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  position: relative;
+  top: -4px;
+  left: 8px;
+}
+
+.menu-btn span {
+  display: block;
+  height: 2px;
+  background: var(--ink);
+}
+
+.brand {
+  display: block;
+  width: min(318px, 55vw);
+  height: 52px;
+  margin-left: 39px;
+  min-width: 0;
+}
+
+.brand img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ---------- Akun setelah login (dari kode beranda) ---------- */
+.account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.account__toggle {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.account__toggle svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.3s ease;
+}
+
+.account__toggle.is-open svg {
+  transform: rotate(90deg);
+}
+
+.avatar-link {
+  display: block;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #cfcfcf;
+}
+
+.avatar-link svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: #f2f2f2;
+}
+
+.avatar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-link:hover {
+  opacity: 0.9;
+}
+
+/* ---------- Menu samping: geser dari kiri ke kanan ---------- */
+.side-menu {
+  position: fixed;
+  top: var(--header-h);
+  bottom: 0;
+  left: 0;
+  z-index: 90;
+  width: 232px;
+  padding: 8px 0 14px;
+  background: #fff;
+  border-radius: 0 0 12px 0;
+  box-shadow: 3px 4px 10px rgba(0, 0, 0, 0.14);
+  transform: translateX(-100%);
+  visibility: hidden;
+  transition: transform 0.35s ease, visibility 0.35s;
+}
+
+.side-menu.is-open {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.side-menu__link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 42px;
+  padding: 0 16px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.side-menu__link svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.side-menu__label {
+  margin: 10px 0 0 16px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #555;
+  text-transform: uppercase;
+}
+
+.side-menu__divider,
+.profile-menu__divider {
+  margin: 8px 16px;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+/* ---------- Panel profil: turun ke bawah ---------- */
+.dropdown {
+  position: fixed;
+  z-index: 120;
+  background: #fff;
+  border: 1px solid #e3ddd0;
+  border-radius: 10px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-12px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+}
+
+.dropdown.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.profile-menu {
+  width: 226px;
+  padding: 16px 0 12px;
+}
+
+.profile-menu__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 18px;
+}
+
+.profile-menu__avatar {
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #cfcfcf;
+}
+
+.profile-menu__avatar svg,
+.profile-menu__avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  fill: #f2f2f2;
+}
+
+.profile-menu__title {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.profile-menu__sub {
+  margin-top: 4px;
+  font-size: 9px;
+  color: #666;
+}
+
+.profile-menu__item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 9px 24px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.profile-menu__item svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.profile-menu__item.is-danger {
+  color: #e02424;
+}
+
+/* =========================================================
+   Layout Halaman Status Pesanan
+   ========================================================= */
+.container {
+  flex: 1;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 58px var(--gutter) 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.order-status {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.order-status__title {
+  font-size: clamp(24px, 2.2vw, 31px);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 42px;
+}
+
+/* Lingkaran Putih Tempat Gambar Ilustrasi */
+.status-badge {
+  width: min(392px, 82vw);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  margin-bottom: 58px;
+}
+
+.status-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Tombol LIHAT DETAIL */
+.btn-detail {
+  display: inline-grid;
+  place-items: center;
+  width: min(344px, 85vw);
+  height: 70px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--btn-coral);
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.btn-detail:hover {
+  filter: brightness(0.95);
+  transform: translateY(-2px);
+}
+
+/* ---------- Footer (dari beranda) ---------- */
+.site-footer {
+  margin-top: auto;
+  background: var(--footer-bg);
+  border-top: 1px solid var(--footer-border);
+  font-family: var(--footer-font);
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--footer-ink);
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  min-height: 76px;
+  padding: 0 32px;
+  box-sizing: border-box;
+}
+
+.site-footer__brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.site-footer__name {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+
+.site-footer__copy {
+  margin: 0;
+  color: var(--footer-muted);
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer__links a {
+  color: var(--footer-muted);
+  text-decoration: none;
+}
+
+.site-footer__links a:hover {
+  color: var(--footer-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-footer a:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* ---------- Responsif ---------- */
+@media (max-width: 640px) {
+  .brand {
+    margin-left: 20px;
+    width: min(256px, 40vw);
+  }
+
+  .container {
+    padding: 36px 16px 48px;
+  }
+
+  .order-status__title {
+    margin-bottom: 28px;
+  }
+
+  .status-badge {
+    margin-bottom: 36px;
+  }
+
+  .btn-detail {
+    height: 58px;
+    font-size: 19px;
+  }
+
+  .site-footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .site-footer__links {
+    gap: 16px;
+  }
+}
+
+.side-menu {
+  position: fixed;
+  top: 0 !important;
+  bottom: 0;
+  left: 0;
+  z-index: 90;
+  width: 232px;
+  padding-top: 90px;
+  background: #fff;
+  border-radius: 0 0 12px 0;
+  box-shadow: 3px 4px 10px rgba(0, 0, 0, 0.14);
+  transform: translateX(-100%);
+  visibility: hidden;
+  transition: transform 0.35s ease, visibility 0.35s;
+}
+
+.profile-menu {
+  position: fixed;
+  top: 80px;
+  right: 25px;
+  width: 226px;
+  padding: 16px 0 12px;
+}
+
+/* Membuka sidebar saat garis tiga dicentang */
+#toggle-menu:checked ~ .side-menu {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+/* Membuka dropdown profil saat panah dicentang */
+#toggle-profile:checked ~ .profile-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Memutar ikon panah bawah saat aktif */
+#toggle-profile:checked ~ .site-header .account__toggle svg {
+  transform: rotate(90deg);
+}
+
+.side-menu__link:hover,
+.profile-menu__item:hover {
+  background: #f5f2eb;
+}
